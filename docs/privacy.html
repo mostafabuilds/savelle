@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Savelle privacy</title>
+<style>
+  body { font: 17px/1.65 "Segoe UI", Tahoma, sans-serif; color: #1d2430; background: #fff;
+    max-width: 680px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 30px; line-height: 1.25; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 6px; }
+  a { color: #0b6e4f; }
+  .date { color: #5a6475; margin: 0 0 20px; }
+  li { margin: 6px 0; }
+  section + section { border-top: 1px solid #d9dee6; margin-top: 56px; padding-top: 40px; }
+</style>
+</head>
+<body>
+<section>
+<h1>Savelle privacy</h1>
+<p class="date">For version 3.2.0. <a href="#ar" lang="ar">بالعربي</a></p>
+<p>Savelle has no accounts, no ads and no tracking. We run no server, and nothing about you is sent to us.</p>
+
+<h2>Why the extension can see every site</h2>
+<p>To put a button on a video, the extension has to find the video on the page, and Chrome describes that as
+access to your data on all websites. It uses this access for these things only:</p>
+<ul>
+<li>It looks for videos on the pages you open, and reads the video's address, title, size and length.</li>
+<li>It notes the addresses of video streams each tab loads, up to 12 per tab. This list stays in the browser's
+memory. A tab's list is removed when you close the tab, and all of it when you close the browser.</li>
+</ul>
+<p>It doesn't read passwords, messages or forms, and it doesn't keep a history of the sites you visit.</p>
+
+<h2>What goes to the Savelle program</h2>
+<p>The extension talks only to the Savelle program on the same computer.</p>
+<ul>
+<li>When you press the button, it sends the video's address, its title, the page's address and the stream addresses.</li>
+<li>On YouTube, Dailymotion, TikTok, X and Facebook it also sends the video's address when a video is on screen,
+to show whether it is already downloading. The program doesn't save this.</li>
+</ul>
+
+<h2>What stays on your computer</h2>
+<p>Your download list is kept in <code>%LOCALAPPDATA%\Savelle</code>: title, page address, quality, status and file location.
+Until a download finishes, it also holds the stream addresses it needs to continue. Use Remove in Savelle to take an
+item off the list. The videos themselves are never deleted for you.</p>
+
+<h2>What goes over the internet</h2>
+<ul>
+<li>Savelle contacts the video's own site to download it. As with any visit, the site can see your internet address.
+Savelle doesn't use your sign-ins or cookies.</li>
+<li>When you press Update engine, Savelle contacts pypi.org to get the newest yt-dlp, the part that does the downloading.</li>
+</ul>
+
+<h2>Questions</h2>
+<p>Ask on the <a href="https://github.com/mostafabuilds/savelle/issues">Issues page</a> on GitHub. Questions there are public, so leave out anything private.</p>
+</section>
+
+<section id="ar" lang="ar" dir="rtl">
+<h1>الخصوصية في Savelle</h1>
+<p class="date">للإصدار 3.2.0</p>
+<p>مفيش في Savelle حسابات ولا إعلانات ولا تتبّع. مفيش عندنا سيرفر، ومفيش أي حاجة عنك بتوصلنا.</p>
+
+<h2>ليه الإضافة بتشوف كل المواقع</h2>
+<p>عشان تحط زرار على الفيديو، لازم تلاقيه في الصفحة الأول، وChrome بيسمّي ده إذن على بياناتك في كل المواقع.
+الإضافة بتستخدم الإذن ده في الحاجات دي بس:</p>
+<ul>
+<li>بتدوّر على الفيديوهات في الصفحات اللي بتفتحها، وبتقرا عنوان الفيديو واسمه ومقاسه ومدته.</li>
+<li>بتفتكر عناوين بث الفيديو اللي كل تاب بيحمّلها، لحد 12 عنوان للتاب. القايمة دي في ذاكرة المتصفح بس.
+قايمة التاب بتتمسح لما تقفله، وكلها بتتمسح لما تقفل المتصفح.</li>
+</ul>
+<p>مش بتقرا كلمات السر ولا الرسايل ولا اللي بتكتبه، ومش بتحتفظ بسجل للمواقع اللي زرتها.</p>
+
+<h2>إيه اللي بيروح لبرنامج Savelle</h2>
+<p>الإضافة بتكلم برنامج Savelle اللي على نفس الجهاز بس.</p>
+<ul>
+<li>لما تدوس الزرار، بتبعت عنوان الفيديو واسمه وعنوان الصفحة وعناوين البث.</li>
+<li>على يوتيوب وديليموشن وتيك توك وX وفيسبوك، بتبعت كمان عنوان الفيديو لما يظهر قدامك، عشان تعرض لو هو بينزل
+أصلًا. البرنامج مش بيحفظ ده.</li>
+</ul>
+
+<h2>إيه اللي بيفضل على جهازك</h2>
+<p>قايمة التحميلات محفوظة في <code dir="ltr">%LOCALAPPDATA%\Savelle</code>: الاسم وعنوان الصفحة والجودة والحالة ومكان الملف.
+ولحد ما التحميل يخلص، بتحتفظ كمان بعناوين البث اللي محتاجها عشان يكمّل. دوس Remove في البرنامج عشان تشيل حاجة من
+القايمة. الفيديوهات نفسها مش بتتمسح لوحدها أبدًا.</p>
+
+<h2>إيه اللي بيطلع على الإنترنت</h2>
+<ul>
+<li>Savelle بيتصل بموقع الفيديو نفسه عشان ينزّله. وزي أي زيارة، الموقع بيشوف عنوان الإنترنت بتاعك.
+Savelle مش بيستخدم تسجيل دخولك ولا الكوكيز.</li>
+<li>لما تدوس Update engine، بيتصل بـ pypi.org عشان يجيب آخر نسخة من yt-dlp، وده الجزء اللي بينزّل الفيديوهات.</li>
+</ul>
+
+<h2>أسئلة</h2>
+<p>اسأل في <a href="https://github.com/mostafabuilds/savelle/issues">صفحة Issues</a> على GitHub. الأسئلة هناك ظاهرة للكل، فما تكتبش فيها حاجة خاصة.</p>
+</section>
+</body>
+</html>
